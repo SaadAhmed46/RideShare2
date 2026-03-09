@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0b253f">
+  <meta name="description" content="View our fleet of premium replacement vehicles. All vehicles are well-maintained and insurance-approved.">
+  <title>Our Fleet - Rideshare Replacement</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="header-container">
+      <div class="logo">Rideshare <span>Replacement</span></div>
+      <button class="menu-toggle">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Our Fleet</h1>
+      <p>Premium vehicles available for immediate rental</p>
+    </div>
+  </section>
+
+  <!-- Fleet Categories -->
+  <section>
+    <div class="container">
+      <h2>Available Vehicles</h2>
+      <p class="lead text-center">Commercial Vehicle Hire – Rideshare Ready<br>
+      We provide fully compliant commercial vehicles for Uber, DiDi, and rideshare drivers across Queensland.</p>
+
+      <div class="fleet-categories">
+        <div class="fleet-category fade-in" data-category="suv">
+          <div class="category-image">
+            <img src="assets/images/cars/Suv/kia sorento.jpg" alt="SUV">
+          </div>
+          <div class="category-content">
+            <h3>SUV</h3>
+            <p>Spacious SUVs for families and larger groups. Perfect for UberXL and maxi taxi services.</p>
+            <span class="category-badge">Family Friendly</span>
+          </div>
+        </div>
+
+        <div class="fleet-category fade-in" data-category="sedan">
+          <div class="category-image">
+            <img src="assets/images/cars/Sedan/toyota camry.jpg" alt="Sedan">
+          </div>
+          <div class="category-content">
+            <h3>Sedan</h3>
+            <p>Comfortable sedans for everyday rideshare work. Reliable and fuel-efficient options.</p>
+            <span class="category-badge">Most Popular</span>
+          </div>
+        </div>
+
+        <div class="fleet-category fade-in" data-category="hybrid">
+          <div class="category-image">
+            <img src="assets/images/cars/Hybrid/toyota prius.jpg" alt="Hybrid">
+          </div>
+          <div class="category-content">
+            <h3>Hybrid</h3>
+            <p>Fuel-efficient hybrid vehicles to keep your running costs low while you earn.</p>
+            <span class="category-badge">Eco Friendly</span>
+          </div>
+        </div>
+
+        <div class="fleet-category fade-in" data-category="luxury">
+          <div class="category-image">
+            <img src="assets/images/cars/Premium/bmw 5 series.PNG" alt="Luxury">
+          </div>
+          <div class="category-content">
+            <h3>Luxury</h3>
+            <p>Premium vehicles for Uber Black, Uber Comfort, and high-end taxi services.</p>
+            <span class="category-badge">Premium</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic Car Display Section -->
+      <div id="car-display-section" class="car-display-section" style="display: block;">
+        <h3 id="car-section-title" class="section-title">Available SUVs</h3>
+        <div id="car-grid" class="car-grid">
+          <!-- Cars will be loaded here dynamically -->
+        </div>
+      </div>
+
+      <!-- Fleet Features Card -->
+      <div class="card fleet-pricing fade-in" aria-labelledby="fleet-pricing-title" style="margin-top: 3rem;">
+        <div class="card-content">
+          <h3 id="fleet-pricing-title" class="card-title">Commercial Vehicle Hire – Rideshare Ready</h3>
+          <p class="card-description">We provide fully compliant commercial vehicles for Uber, DiDi, and rideshare drivers across Queensland.</p>
+          <div style="display:flex;gap:2rem;flex-wrap:wrap;align-items:flex-start;">
+            <div>
+              <h4 style="margin:0 0 .25rem 0;">Rideshare Ready Features:</h4>
+              <ul>
+                <li>Book Hire</li>
+                <li>COI (Certificate of Inspection)</li>
+                <li>Commercial registration</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Not-At-Fault Replacement Vehicles -->
+  <section class="light-bg fade-in">
+    <div class="container">
+      <h2>Not-At-Fault Replacement Vehicles</h2>
+      <p>If you were not at fault in an accident, you may be eligible for a replacement vehicle at no upfront cost.</p>
+      <h3>Eligibility rules:</h3>
+      <ul>
+        <li>The accident must involve another vehicle</li>
+        <li>The other driver must be at fault</li>
+        <li>You must provide their contact details and insurer information</li>
+        <li>We liaise directly with the at-fault insurer to recover costs on your behalf</li>
+      </ul>
+      
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="light-bg fade-in">
+    <div class="container text-center">
+      <h2>Ready to Book?</h2>
+      <p>Contact us today for immediate availability and same-day delivery options.</p>
+      <a href="contact.html" class="btn btn-secondary mt-2">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Floating Get Your Replacement Button -->
+  <button id="floatingApplyBtn" class="floating-apply-btn" title="Get Your Replacement Vehicle" aria-label="Get Your Replacement Button" onclick="handleApplyButtonClick()">
+    <span class="btn-text">Get Your Replacement</span>
+    <span class="btn-icon">→</span>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Rideshare Replacement. All rights reserved. | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Fleet Category Click Handler
+    document.addEventListener('DOMContentLoaded', function() {
+      console.log('Fleet.js loaded inline');
+
+      const categoryCards = document.querySelectorAll('.fleet-category');
+      const carDisplaySection = document.getElementById('car-display-section');
+      const carGrid = document.getElementById('car-grid');
+      const carSectionTitle = document.getElementById('car-section-title');
+
+      console.log('Found category cards:', categoryCards.length);
+      console.log('Car display section:', carDisplaySection);
+
+      // Category names mapping
+      const categoryNames = {
+        'suv': 'SUVs',
+        'sedan': 'Sedans',
+        'hybrid': 'Hybrid Vehicles',
+        'luxury': 'Luxury Vehicles'
+      };
+
+      // Folder mapping for categories
+      const folderMapping = {
+        'suv': 'Suv',
+        'sedan': 'Sedan',
+        'hybrid': 'Hybrid',
+        'luxury': 'Premium'
+      };
+
+      // Car images for each category
+      const carData = {
+        'suv': [
+          { name: 'Kia Sorento', image: 'kia sorento.jpg' },
+          { name: 'Nissan Pathfinder', image: 'nissan pathfinder.PNG' },
+          { name: 'Toyota Kluger', image: 'toyota kluger.jpg' },
+          { name: 'Toyota RAV 4', image: 'toyota rav 4.jpg' }
+        ],
+        'sedan': [
+          { name: 'Ford Mondeo', image: 'ford mondeo.jpg' },
+          { name: 'Toyota Camry', image: 'toyota camry.jpg' },
+          { name: 'Toyota Corolla 2', image: 'toyota corolla 2.jpg' },
+          { name: 'Toyota Corolla', image: 'toyota corolla.jpg' }
+        ],
+        'hybrid': [
+          { name: 'Toyota Aqua', image: 'toyota aqua.PNG' },
+          { name: 'Toyota Kluger', image: 'toyota kluger.jpg' },
+          { name: 'Toyota Prius', image: 'toyota prius.jpg' }
+        ],
+        'luxury': [
+          { name: 'BMW 5 Series', image: 'bmw 5 series.PNG' }
+        ]
+      };
+
+      // Handle category card clicks
+      categoryCards.forEach(card => {
+        card.addEventListener('click', function() {
+          console.log('Category clicked:', this.getAttribute('data-category'));
+
+          const category = this.getAttribute('data-category');
+
+          // Remove active class from all cards
+          categoryCards.forEach(c => c.classList.remove('active'));
+
+          // Add active class to clicked card
+          this.classList.add('active');
+
+          // Update section title
+          carSectionTitle.textContent = `Available ${categoryNames[category]}`;
+
+          // Load cars for this category
+          loadCarsForCategory(category);
+
+          // Show the car display section with smooth scroll
+          carDisplaySection.style.display = 'block';
+          carDisplaySection.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        });
+      });
+
+      // Function to load cars for a category
+      function loadCarsForCategory(category) {
+        // Clear existing cars
+        carGrid.innerHTML = '';
+
+        // Get cars for this category
+        const cars = carData[category] || [];
+
+        console.log('Loading cars for category:', category, 'Cars found:', cars.length);
+
+        // Create car cards
+        cars.forEach(car => {
+          const carCard = document.createElement('div');
+          carCard.className = 'car-card fade-in';
+
+          carCard.innerHTML = `
+            <div class="car-image">
+              <img src="assets/images/cars/${folderMapping[category]}/${car.image}" alt="${car.name}" onerror="console.log('Image failed to load:', this.src)">
+            </div>
+            <div class="car-content">
+              <h4>${car.name}</h4>
+              <p>Rideshare-ready vehicle available for immediate hire.</p>
+            </div>
+          `;
+
+          carGrid.appendChild(carCard);
+        });
+
+        // If no cars found, show message
+        if (cars.length === 0) {
+          carGrid.innerHTML = '<p class="no-cars">No vehicles available in this category at the moment.</p>';
+        }
+      }
+    });
+  </script>
+  <script src="assets/js/fleet.js"></script>
+  <script>
+    // ===== FINAL FLOATING BUTTON INITIALIZATION =====
+    if (typeof handleApplyButtonClick === 'undefined') {
+      window.handleApplyButtonClick = function() {
+        console.log('✓ Apply button clicked!');
+        window.location.href = 'contact.html';
+      };
+    }
+  </script>
+</body>
+</html>

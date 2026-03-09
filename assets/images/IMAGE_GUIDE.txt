@@ -1,0 +1,51 @@
+<!-- Placeholder images for Recovery Ride Rentals AU -->
+<!-- Replace these with actual car images -->
+
+<!-- To create placeholder images, you can:
+1. Use online placeholder services like:
+   - https://placeholder.com/400x250?text=Car+Image
+   - https://via.placeholder.com/400x250?text=Toyota+Corolla
+   - https://placehold.it/400x250/0B1F3A/FFC107?text=Vehicle
+
+2. Or generate them locally using Python:
+   from PIL import Image, ImageDraw, ImageFont
+   
+   img = Image.new('RGB', (400, 250), color=(176, 176, 176))
+   draw = ImageDraw.Draw(img)
+   draw.text((150, 110), "Car Image", fill=(255, 193, 7))
+   img.save('car1.jpg')
+
+3. Download free stock car photos from:
+   - Unsplash.com
+   - Pexels.com
+   - Pixabay.com
+
+File list to create:
+- assets/images/cars/car1.jpg - Toyota Corolla Hatchback
+- assets/images/cars/car2.jpg - Hyundai i30
+- assets/images/cars/car3.jpg - Mazda3
+- assets/images/cars/car4.jpg - Toyota Camry
+- assets/images/cars/car5.jpg - Hyundai Elantra
+- assets/images/cars/car6.jpg - Honda Accord
+- assets/images/cars/car7.jpg - Toyota RAV4
+- assets/images/cars/car8.jpg - Hyundai Tucson
+- assets/images/cars/car9.jpg - Mazda CX-5
+- assets/images/cars/car10.jpg - Toyota Kluger
+- assets/images/cars/car11.jpg - BMW 3 Series
+- assets/images/cars/car12.jpg - Audi A4
+- assets/images/cars/car13.jpg - Toyota Hiace
+- assets/images/cars/car14.jpg - Ford Transit
+- assets/images/cars/car15.jpg - Mercedes V-Class
+- assets/images/cars/car16.jpg - VW Transporter
+- assets/images/cars/car17.jpg - Isuzu D-Max
+- assets/images/cars/car18.jpg - Ford Ranger
+- assets/images/hero.jpg - Hero section background
+- assets/images/logo.png - Company logo
+
+For development/testing, you can use:
+- Placeholder.com service by updating image URLs
+- CSS background colors while waiting for real images
+- Simple SVG placeholders
+
+All HTML files reference these images correctly.
+-->

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0b253f">
+  <meta name="description" content="About Rideshare Replacement. Premium replacement vehicles since 2018. Trusted by thousands of accident victims.">
+  <title>About Us - Rideshare Replacement</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="header-container">
+      <div class="logo">Rideshare <span>Replacement</span></div>
+      <button class="menu-toggle">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>About Rideshare Replacement</h1>
+      <p>Your trusted partner in accident recovery</p>
+    </div>
+  </section>
+
+  <!-- Commercial Vehicles Section -->
+  <section>
+    <div class="container">
+      <h2>Commercial Vehicle Hire - Rideshare Ready</h2>
+      <p>We provide fully compliant commercial vehicles for Uber, DiDi, and rideshare drivers across Queensland.</p>
+      <ul>
+        <li>Book Hire</li>
+        <li>COI (Certificate of Inspection)</li>
+        <li>Commercial registration</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Not-At-Fault Section -->
+  <section class="light-bg fade-in">
+    <div class="container">
+      <h2>Not-At-Fault Replacement Vehicles</h2>
+      <p>If you were not at fault in an accident, you may be eligible for a replacement vehicle at no upfront cost.</p>
+      <h3>To qualify:</h3>
+      <ul>
+        <li>The accident must involve another vehicle</li>
+        <li>The other driver must be at fault.</li>
+        <li>You must provide their contact details and insurer information</li>
+      </ul>
+      <p>Our fleet includes sedans as well as SUVs. We liaise directly with the at-fault insurer to recover costs on your behalf.</p>
+    </div>
+  </section>
+
+  <!-- Floating Get Your Replacement Button -->
+  <button id="floatingApplyBtn" class="floating-apply-btn" title="Get Your Replacement Vehicle" aria-label="Get Your Replacement Button" onclick="handleApplyButtonClick()">
+    <span class="btn-text">Get Your Replacement</span>
+    <span class="btn-icon">→</span>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Rideshare Replacement. All rights reserved. | <a href="contact.html">Contact</a> | <a href="fleet.html">Fleet</a></p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // ===== FINAL FLOATING BUTTON INITIALIZATION =====
+    if (typeof handleApplyButtonClick === 'undefined') {
+      window.handleApplyButtonClick = function() {
+        console.log('✓ Apply button clicked!');
+        const contactSection = document.querySelector('#contact');
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      };
+    }
+  </script>
+</body>
+</html>
